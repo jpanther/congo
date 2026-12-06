@@ -88,12 +88,6 @@
   {{ with union .Site.Params.keywords .Params.keywords -}}
     <meta name="keywords" content="{{ delimit . `, ` }}" />
   {{- end }}
-  {{ with .Site.Params.robots }}
-    <meta name="robots" content="{{ . }}" />
-  {{ end }}
-  {{ with .Params.robots }}
-    <meta name="robots" content="{{ . }}" />
-  {{ end }}
   {{ if .Params.canonicalUrl }}
     <link rel="canonical" href="{{ .Params.canonicalUrl }}" />
   {{ else }}
