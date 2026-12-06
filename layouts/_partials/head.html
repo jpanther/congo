@@ -16,7 +16,7 @@
   {{ $jsAppearance := resources.Get "js/appearance.js" }}
   {{ $jsAppearance = $jsAppearance | resources.Minify | resources.Fingerprint $algorithm }}
   <script
-    type="text/javascript"
+    
     src="{{ $jsAppearance.Permalink }}"
     integrity="{{ $jsAppearance.Data.Integrity }}"
   ></script>
@@ -64,7 +64,7 @@
     {{ $bundleJS := $assets.Get "js" | resources.Concat "js/main.bundle.js" | resources.Minify | resources.Fingerprint $algorithm }}
     <script
       defer
-      type="text/javascript"
+      
       id="script-bundle"
       src="{{ $bundleJS.Permalink }}"
       integrity="{{ $bundleJS.Data.Integrity }}"
