@@ -124,9 +124,6 @@
   {{ with .Site.Params.verification.yandex }}
     <meta name="yandex-verification" content="{{ . }}" />
   {{ end }}
-  {{ with $.Params.externalUrl }}
-    <meta http-equiv="refresh" content="0; url={{ . }}" />
-  {{ end }}
   {{/* Social */}}
   {{ partial "opengraph.html" . }}
   {{ partial "twitter_cards.html" . }}
