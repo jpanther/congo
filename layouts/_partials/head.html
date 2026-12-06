@@ -85,9 +85,6 @@
       {{ end }}
     {{ end }}"
   />
-  {{ with union .Site.Params.keywords .Params.keywords -}}
-    <meta name="keywords" content="{{ delimit . `, ` }}" />
-  {{- end }}
   {{ with .Site.Params.robots }}
     <meta name="robots" content="{{ . }}" />
   {{ end }}
