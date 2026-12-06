@@ -147,9 +147,9 @@
   {{ partial "analytics.html" . }}
   {{/* Declare alternates */}}
   {{- if .IsTranslated -}}
-    <link rel="alternate" hreflang="{{ .Lang }}" href="{{ .Permalink }}" />
+    <link rel="alternate" hreflang="{{ .Lang }}" href="{{ .Permalink | absURL }}" />
     {{- range .Translations -}}
-      <link rel="alternate" hreflang="{{ .Lang }}" href="{{ .Permalink }}" />
+      <link rel="alternate" hreflang="{{ .Lang }}" href="{{ .Permalink | absURL }}" />
     {{- end -}}
   {{- end -}}
   {{/* Extend head - eg. for custom analytics scripts, etc. */}}
