@@ -7,7 +7,7 @@
   {{ $mermaidJS := slice $mermaidLib $mermaidConfig | resources.Concat "js/mermaid.bundle.js" | resources.Fingerprint $algorithm }}
   <script
     defer
-    type="text/javascript"
+    
     src="{{ $mermaidJS.Permalink }}"
     integrity="{{ $mermaidJS.Data.Integrity }}"
   ></script>
@@ -20,7 +20,7 @@
   {{ $chartJS := slice $chartLib $chartConfig | resources.Concat "js/chart.bundle.js" | resources.Fingerprint $algorithm }}
   <script
     defer
-    type="text/javascript"
+    
     src="{{ $chartJS.Permalink }}"
     integrity="{{ $chartJS.Data.Integrity }}"
   ></script>
